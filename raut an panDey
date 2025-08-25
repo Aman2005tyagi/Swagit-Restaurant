@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>How to Make a Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>How to Make a Website</h1>
+        <nav>
+            <ul>
+                <li><a href="#html">HTML</a></li>
+                <li><a href="#css">CSS</a></li>
+                <li><a href="#js">JavaScript</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="html">
+        <h2>Step 1: Learn HTML</h2>
+        <p>HTML (HyperText Markup Language) is the standard markup language used to create the structure of a webpage.</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My Webpage&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello World&lt;/h1&gt;
+    &lt;p&gt;Welcome to my website!&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        <button onclick="showAlert('html')">Try It Yourself!</button>
+    </section>
+
+    <section id="css">
+        <h2>Step 2: Learn CSS</h2>
+        <p>CSS (Cascading Style Sheets) is used to style and layout the web pages, such as changing colors, fonts, and spacing.</p>
+        <pre><code>body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: blue;
+}
+
+p {
+    font-size: 18px;
+    color: gray;
+}</code></pre>
+        <button onclick="showAlert('css')">Try It Yourself!</button>
+    </section>
+
+    <section id="js">
+        <h2>Step 3: Learn JavaScript</h2>
+        <p>JavaScript is a programming language used to make the website interactive and dynamic.</p>
+        <pre><code>function greet() {
+    alert('Hello! Welcome to the website!');
+}
+
+greet();</code></pre>
+        <button onclick="showAlert('js')">Try It Yourself!</button>
+    </section>
+
+    <footer>
+        <p>Created by YourName | <a href="https://developer.mozilla.org/en-US/docs/Web">MDN Web Docs</a></p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
